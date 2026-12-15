@@ -19,9 +19,9 @@ the difference between them was small but yet 4B was slightly better.
 quantization didnt matter the Q4 actually worked better than the Q8 which is strange. 
 
 
---> so bottom line if your handwriting is good and if your spelling is relatively good, and your photo is good, you can achive 90+% accuracy. 
+--> so bottom line if your handwriting is good and if your spelling is relatively good, and your photo is good, you can achive 90+% accuracy. but since most of us arent you can expect an accuracy of 70-95% depending on many factors like photo quality, and your handwriting quality and spelling. 
 
-fine tunning for your own shtyy handwriting though might increase the accuracy issue, but didn't test this far (needs more tokens xD).
+fine tunning for your own shtyy handwriting though might increase the accuracy issue, but I didn't test this so far (needs more tokens xD).
 
 Good luck bruh :) 
 Fine tuning f
